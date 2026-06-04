@@ -1,0 +1,564 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e6]:
+  - navigation [ref=e8]:
+    - generic [ref=e9]:
+      - link "opg logo" [ref=e11] [cursor=pointer]:
+        - /url: https://www.opg.com
+        - img "opg logo" [ref=e12] [cursor=pointer]
+      - navigation "Main menu navigation list items" [ref=e13]:
+        - listitem [ref=e14]:
+          - text: 
+          - link "About" [ref=e15] [cursor=pointer]:
+            - /url: https://www.opg.com/about-us/
+            - generic [ref=e16] [cursor=pointer]: About
+          - text:    
+        - listitem [ref=e17]:
+          - text: 
+          - link "Power generation" [ref=e18] [cursor=pointer]:
+            - /url: https://www.opg.com/power-generation/
+            - generic [ref=e19] [cursor=pointer]: Power generation
+          - text:   
+        - listitem [ref=e20]:
+          - text: 
+          - link "Projects & services" [ref=e21] [cursor=pointer]:
+            - /url: https://www.opg.com/projects-services/
+            - generic [ref=e22] [cursor=pointer]: Projects & services
+          - text:  
+        - listitem [ref=e23]:
+          - text:  
+          - link "Communities" [ref=e24] [cursor=pointer]:
+            - /url: https://www.opg.com/communities/
+            - generic [ref=e25] [cursor=pointer]: Communities
+          - text:        
+        - listitem [ref=e26]:
+          - text: 
+          - link "News & resources" [ref=e27] [cursor=pointer]:
+            - /url: https://www.opg.com/news-resources/
+            - generic [ref=e28] [cursor=pointer]: News & resources
+          - text:  
+      - navigation "Secondary menu navigation list items" [ref=e30]:
+        - listitem [ref=e31]:
+          - link "Careers" [ref=e32] [cursor=pointer]:
+            - /url: https://www.opg.com/careers/
+            - generic [ref=e33] [cursor=pointer]: Careers
+        - listitem [ref=e34]:
+          - link "Investors" [ref=e35] [cursor=pointer]:
+            - /url: https://www.opg.com/investor-relations/
+            - generic [ref=e36] [cursor=pointer]: Investors
+        - listitem [ref=e37]:
+          - link "Reports" [ref=e38] [cursor=pointer]:
+            - /url: https://www.opg.com/reporting/
+            - generic [ref=e39] [cursor=pointer]: Reports
+      - navigation "Links menu navigation list items" [ref=e41]:
+        - listitem [ref=e42]:
+          - button "" [ref=e43] [cursor=pointer]
+        - listitem [ref=e44]:
+          - generic "Open Search Bar" [ref=e45]: 
+          - generic: 
+        - text: 
+    - text:                          
+  - generic [ref=e56]:
+    - generic [ref=e57]:
+      - button "Pause" [ref=e58] [cursor=pointer]:
+        - generic [ref=e59] [cursor=pointer]: 
+      - button "Play" [ref=e60] [cursor=pointer]:
+        - generic [ref=e61] [cursor=pointer]: 
+    - list [ref=e62]:
+      - generic [ref=e64]:
+        - tabpanel [ref=e65]:
+          - listitem [ref=e67]:
+            - generic [ref=e72]:
+              - heading "ELECTRICITY IS ONTARIO'S SUPERPOWER" [level=1] [ref=e74]:
+                - text: ELECTRICITY IS ONTARIO'S
+                - strong [ref=e75]: SUPERPOWER
+              - paragraph [ref=e76]: Our hydro and nuclear projects are Superpowering Ontario's economy and creating jobs for generations.
+              - link "Read more regarding Learn More (opens in a new tab)" [ref=e77] [cursor=pointer]:
+                - /url: https://www.opg.com/build
+                - button "Learn More " [ref=e78] [cursor=pointer]:
+                  - text: Learn
+                  - generic [ref=e79] [cursor=pointer]: More 
+        - tabpanel [ref=e80]:
+          - listitem [ref=e82]:
+            - generic [ref=e83]:
+              - img [ref=e85]
+              - generic [ref=e88]:
+                - heading [level=1] [ref=e90]:
+                  - text: Under
+                  - strong [ref=e91]: budget
+                  - text: ", ahead of"
+                  - strong [ref=e92]: schedule
+                - paragraph [ref=e93]: Construction on our Darlington Refurbishment has been completed and the project is set to be delivered under budget, ahead of schedule!
+                - link [ref=e94] [cursor=pointer]:
+                  - /url: https://www.opg.com/stories/darlington-refurb-construction-completed-ahead-of-schedule-under-budget/
+                  - button [ref=e95] [cursor=pointer]:
+                    - text: Learn
+                    - generic [ref=e96] [cursor=pointer]: more 
+        - tabpanel [ref=e97]:
+          - listitem [ref=e99]:
+            - generic [ref=e100]:
+              - img [ref=e102]
+              - generic [ref=e105]:
+                - heading [level=1] [ref=e107]:
+                  - strong [ref=e108]: Pickering Refurbishment
+                  - text: set to power Ontario’s future
+                - paragraph [ref=e109]: Refurbishing Pickering Nuclear will deliver decades of reliable, low-carbon energy while sustaining high-quality jobs and growing Ontario’s nuclear supply chain.
+                - link [ref=e110] [cursor=pointer]:
+                  - /url: https://www.opg.com/stories/opg-set-to-refurbish-pickering-nuclear-to-secure-decades-more-reliable-low-carbon-power-for-ontario/
+                  - button [ref=e111] [cursor=pointer]:
+                    - text: Learn
+                    - generic [ref=e112] [cursor=pointer]: more 
+        - tabpanel [ref=e113]:
+          - listitem [ref=e115]:
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - heading [level=1] [ref=e122]:
+                  - generic [ref=e123]: Introducing
+                - paragraph [ref=e124]:
+                  - img [ref=e125]
+              - paragraph [ref=e126]: Discover our innovative energy education program, created in collaboration with the Ontario Science Centre and Ontario Tech University.
+              - link [ref=e127] [cursor=pointer]:
+                - /url: https://wattnext.ca/
+                - button [ref=e128] [cursor=pointer]:
+                  - text: Learn
+                  - generic [ref=e129] [cursor=pointer]: more 
+        - tabpanel [ref=e130]:
+          - listitem [ref=e132]:
+            - generic [ref=e133]:
+              - img [ref=e135]
+              - generic [ref=e138]:
+                - heading [level=1] [ref=e140]:
+                  - text: OPG marks new milestones in construction of
+                  - strong [ref=e141]: G7’s first SMR
+                - link [ref=e142] [cursor=pointer]:
+                  - /url: https://www.opg.com/story/opg-marks-new-milestones-in-construction-of-g7s-first-small-modular-reactor/
+                  - button [ref=e143] [cursor=pointer]:
+                    - text: Learn
+                    - generic [ref=e144] [cursor=pointer]: More 
+        - tabpanel [ref=e145]:
+          - listitem [ref=e147]:
+            - generic [ref=e148]:
+              - img [ref=e150]
+              - generic [ref=e153]:
+                - heading [level=1] [ref=e155]:
+                  - text: Exploring
+                  - strong [ref=e156]: new nuclear
+                  - text: near Port Hope
+                - paragraph [ref=e157]: OPG will begin working with the Town of Port Hope and First Nations to explore new nuclear generation at our Wesleyville site.
+                - link [ref=e158] [cursor=pointer]:
+                  - /url: https://www.opg.com/stories/opg-working-with-port-hope-indigenous-nations-to-explore-new-nuclear-generation-at-wesleyville-site/
+                  - button [ref=e159] [cursor=pointer]:
+                    - text: Learn
+                    - generic [ref=e160] [cursor=pointer]: More 
+      - tablist [ref=e161]:
+        - tab "1 of 6" [selected] [ref=e162] [cursor=pointer]:
+          - generic [ref=e166] [cursor=pointer]: Electricity is Ontario's superpower
+        - tab "2 of 6" [ref=e167] [cursor=pointer]:
+          - generic [ref=e170] [cursor=pointer]: Under budget, ahead of schedule
+        - tab "3 of 6" [ref=e171] [cursor=pointer]:
+          - generic [ref=e174] [cursor=pointer]: Refurbishing Pickering Nuclear
+        - tab "4 of 6" [ref=e175] [cursor=pointer]:
+          - generic [ref=e178] [cursor=pointer]: OPG’s innovative energy education program
+        - tab "5 of 6" [ref=e179] [cursor=pointer]:
+          - generic [ref=e182] [cursor=pointer]: OPG marks new milestones in SMR construction
+        - tab "6 of 6" [ref=e183] [cursor=pointer]:
+          - generic [ref=e186] [cursor=pointer]: Exploring new nuclear
+  - img "Kenetic_spark" [ref=e188]
+  - generic [ref=e200]:
+    - heading "Our subsidiaries" [level=2] [ref=e201]
+    - status [ref=e202]:
+      - button "Pause Slider" [ref=e203] [cursor=pointer]
+    - generic [ref=e208]:
+      - link "Enabling a clean energy future., opens is a new window" [ref=e213] [cursor=pointer]:
+        - /url: https://aturapower.com/
+        - img "Enabling a clean energy future., opens is a new window" [ref=e214] [cursor=pointer]
+      - link "Energy solutions that move the world forward., opens is a new window" [ref=e219] [cursor=pointer]:
+        - /url: https://laurentisenergy.com/
+        - img "Energy solutions that move the world forward., opens is a new window" [ref=e220] [cursor=pointer]
+      - link "Simplifying the road to fleet electrification., opens is a new window" [ref=e225] [cursor=pointer]:
+        - /url: https://poweronenergy.ca/
+        - img "Simplifying the road to fleet electrification., opens is a new window" [ref=e226] [cursor=pointer]
+  - generic [ref=e237]:
+    - heading "Powering the electric future" [level=1] [ref=e238]
+    - paragraph [ref=e240]: As Ontario's largest, low-carbon electricity generator, Ontario Power Generation (OPG) invests in local economies and employs thousands of people across Ontario. Together with our family of companies, we are leading the development of new clean technologies, advancing electrification initiatives, and refurbishing our existing assets – all to power the demands of a growing clean economy for decades to come.
+    - link "Read more regarding Powering the electric future (opens in a new tab)" [ref=e241] [cursor=pointer]:
+      - /url: https://www.opg.com/about-us/who-we-are/
+      - button "Learn more " [ref=e242] [cursor=pointer]:
+        - text: Learn
+        - generic [ref=e243] [cursor=pointer]: more 
+  - blockquote [ref=e253]:
+    - generic [ref=e255]:
+      - generic [ref=e257]: 
+      - generic [ref=e259]: We delivered one of the world's single-largest climate-specific actions by closing our coal stations, but that does not make us complacent. It makes OPG hungry to do even more to power Ontario’s homes and businesses – and build on our province’s reputation as a clean-energy powerhouse.
+      - generic [ref=e260]:
+        - generic "Author:" [ref=e261]: Nicolle Butcher
+        - generic "Job Title:" [ref=e262]: President and CEO, OPG
+  - generic [ref=e273]:
+    - heading "Electrify your career" [level=1] [ref=e274]
+    - paragraph [ref=e276]:
+      - generic [ref=e277]: Calling all innovators, changemakers, disruptors, and leaders. Be part of a once-in-a-century energy transition and help us electrify life.
+    - link "Read more regarding Electrify your career (opens in a new tab)" [ref=e278] [cursor=pointer]:
+      - /url: https://www.opg.com/careers/
+      - button "Join OPG " [ref=e279] [cursor=pointer]:
+        - text: Join
+        - generic [ref=e280] [cursor=pointer]: OPG 
+  - img "Kenetic_03" [ref=e282]
+  - generic [ref=e294]:
+    - heading "Key projects and initiatives" [level=2] [ref=e296]
+    - generic [ref=e297]:
+      - generic [ref=e299]:
+        - img "A digital rendering depicting OPG's new Small Modular Reactor at Darlington." [ref=e301]
+        - generic [ref=e302]:
+          - heading "Darlington SMR" [level=3] [ref=e303]:
+            - text: Darlington
+            - generic [ref=e304]: SMR
+          - paragraph [ref=e305]: The Darlington site is the only location in Canada licensed for new nuclear with a completed and accepted Environmental Assessment.
+          - 'link "Read more regarding Read More: Darlington SMR (opens in a new tab)" [ref=e306] [cursor=pointer]':
+            - /url: https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/
+            - button "Learn More " [ref=e307] [cursor=pointer]:
+              - text: Learn
+              - generic [ref=e308] [cursor=pointer]: More 
+      - link "A piece of indigenous artwork featuring a fox, a bird and a dreamcatcher. Our Reconciliation Action Plan  OPG's road map for how we intend to work in partnership with Indigenous communities, businesses, and organizations to advance Reconciliation." [ref=e310] [cursor=pointer]:
+        - /url: https://www.opg.com/about-us/our-commitments/indigenous-relations/reconciliation-action-plan/
+        - generic [ref=e311] [cursor=pointer]:
+          - img "A piece of indigenous artwork featuring a fox, a bird and a dreamcatcher." [ref=e313] [cursor=pointer]
+          - generic [ref=e314] [cursor=pointer]:
+            - heading "Our Reconciliation Action Plan " [level=3] [ref=e315] [cursor=pointer]:
+              - text: Our Reconciliation Action
+              - generic [ref=e316] [cursor=pointer]: Plan 
+            - paragraph: OPG's road map for how we intend to work in partnership with Indigenous communities, businesses, and organizations to advance Reconciliation.
+      - link "An aerial view of the Darlington Nuclear Generating Station. Darlington refurbishment project  OPG has completed the Darlington Refurbishment project ahead of schedule and under budget, securing clean power for decades to come." [ref=e318] [cursor=pointer]:
+        - /url: https://www.opg.com/projects-services/projects/nuclear/darlington-refurbishment/
+        - generic [ref=e319] [cursor=pointer]:
+          - img "An aerial view of the Darlington Nuclear Generating Station." [ref=e321] [cursor=pointer]
+          - generic [ref=e322] [cursor=pointer]:
+            - heading "Darlington refurbishment project " [level=3] [ref=e323] [cursor=pointer]:
+              - text: Darlington refurbishment
+              - generic [ref=e324] [cursor=pointer]: project 
+            - paragraph: OPG has completed the Darlington Refurbishment project ahead of schedule and under budget, securing clean power for decades to come.
+      - link "Water rushes down the Mattagami River. Hydroelectric development  OPG is modernizing and optimizing existing hydroelectric assets to generate more clean and reliable power for decades to come." [ref=e326] [cursor=pointer]:
+        - /url: https://www.opg.com/projects-services/projects/hydroelectric-development/
+        - generic [ref=e327] [cursor=pointer]:
+          - img "Water rushes down the Mattagami River." [ref=e329] [cursor=pointer]
+          - generic [ref=e330] [cursor=pointer]:
+            - heading "Hydroelectric development " [level=3] [ref=e331] [cursor=pointer]:
+              - text: Hydroelectric
+              - generic [ref=e332] [cursor=pointer]: development 
+            - paragraph: OPG is modernizing and optimizing existing hydroelectric assets to generate more clean and reliable power for decades to come.
+  - generic [ref=e344]:
+    - list [ref=e345]:
+      - listitem [ref=e346] [cursor=pointer]
+      - listitem [ref=e347] [cursor=pointer]
+      - listitem [ref=e348] [cursor=pointer]
+      - listitem [ref=e349] [cursor=pointer]
+    - generic [ref=e350]:
+      - generic [ref=e351]:
+        - img "A digital rendering depicting OPG's new Small Modular Reactor at Darlington." [ref=e353]
+        - generic [ref=e356]:
+          - heading "The future of nuclear" [level=2] [ref=e357]
+          - paragraph [ref=e360]: OPG is building North America's first small modular reactor (SMR) at our Darlington site. A total fleet of four SMRs will provide 1,200 new megawatts of clean, reliable, safe nuclear power. That's enough to power about 1.2 million homes for decades.
+          - link "Read more regarding The future of nuclear Learn more (opens in a new tab)" [ref=e361] [cursor=pointer]:
+            - /url: https://www.opg.com/projects-services/projects/nuclear/smr/
+            - button "Learn more " [ref=e362] [cursor=pointer]:
+              - text: Learn
+              - generic [ref=e363] [cursor=pointer]: more 
+      - text:   
+    - button "View previous slide" [ref=e365] [cursor=pointer]
+    - button "View next slide" [ref=e367] [cursor=pointer]:
+      - button "View next slide" [ref=e368] [cursor=pointer]
+  - img "Kenetic_04" [ref=e371]
+  - generic [ref=e382]:
+    - heading "Our stories" [level=2] [ref=e384]
+    - generic [ref=e385]:
+      - generic [ref=e387]:
+        - 'link "OPG’s Heather Ferguson is a Mechanical Technician who currently works at the Chenaux Generating Station. Our stories · 9 min read Perseverance in the trades: OPG Mechanical Technician found her calling on the tools "':
+          - /url: https://www.opg.com/story/perseverance-in-the-trades-opg-mechanical-technician-found-her-calling-on-the-tools
+          - generic [ref=e390] [cursor=pointer]:
+            - img "OPG’s Heather Ferguson is a Mechanical Technician who currently works at the Chenaux Generating Station." [ref=e392] [cursor=pointer]
+            - generic [ref=e394] [cursor=pointer]:
+              - generic [ref=e395] [cursor=pointer]: Our stories · 9 min read
+              - 'heading "Perseverance in the trades: OPG Mechanical Technician found her calling on the tools " [level=2] [ref=e396] [cursor=pointer]':
+                - text: "Perseverance in the trades: OPG Mechanical Technician found her calling on the"
+                - generic [ref=e397] [cursor=pointer]: tools 
+      - generic [ref=e399]:
+        - 'link "OPG''s Erik Dickerson found his passion for welding as a young child - and he''s still as passionate today. Our stories · 10 min read A welder by trade, a teacher at heart: OPG’s Erik Dickerson shares the passion "':
+          - /url: https://www.opg.com/story/a-welder-by-trade-a-teacher-at-heart-opgs-erik-dickerson-shares-the-passion
+          - generic [ref=e402] [cursor=pointer]:
+            - img "OPG's Erik Dickerson found his passion for welding as a young child - and he's still as passionate today." [ref=e404] [cursor=pointer]
+            - generic [ref=e406] [cursor=pointer]:
+              - generic [ref=e407] [cursor=pointer]: Our stories · 10 min read
+              - 'heading "A welder by trade, a teacher at heart: OPG’s Erik Dickerson shares the passion " [level=2] [ref=e408] [cursor=pointer]':
+                - text: "A welder by trade, a teacher at heart: OPG’s Erik Dickerson shares the"
+                - generic [ref=e409] [cursor=pointer]: passion 
+      - generic [ref=e411]:
+        - link "Our stories · 8 min read Students show off their superpowers at Skills Ontario Competition ":
+          - /url: https://www.opg.com/story/students-show-off-their-superpowers-at-skills-ontario-competition
+          - generic [ref=e417] [cursor=pointer]:
+            - generic [ref=e418] [cursor=pointer]: Our stories · 8 min read
+            - heading "Students show off their superpowers at Skills Ontario Competition " [level=2] [ref=e419] [cursor=pointer]:
+              - text: Students show off their superpowers at Skills Ontario
+              - generic [ref=e420] [cursor=pointer]: Competition 
+    - generic [ref=e421]:
+      - strong [ref=e422]: Results 1-3 of 385
+      - button "Load more Our stories" [ref=e423] [cursor=pointer]: Load more
+  - img "Kenetic_05" [ref=e425]
+  - generic [ref=e437]:
+    - heading "Generating news" [level=2] [ref=e440]
+    - status [ref=e441]:
+      - button "Pause Slider" [ref=e442] [cursor=pointer]
+    - generic [ref=e443]:
+      - button "Previous" [ref=e444] [cursor=pointer]: 
+      - generic [ref=e446]:
+        - link [ref=e450] [cursor=pointer]:
+          - /url: https://www.opg.com/release/cgf-and-bof-announce-innovative-equity-investment-in-world-leading-opg-smr-project
+          - generic [ref=e451] [cursor=pointer]:
+            - img [ref=e453] [cursor=pointer]
+            - heading [level=3] [ref=e455] [cursor=pointer]:
+              - text: Canada Growth Fund and Building Ontario Fund announce innovative equity investment in world-leading OPG SMR
+              - generic [ref=e456] [cursor=pointer]: project 
+        - link [ref=e460] [cursor=pointer]:
+          - /url: https://www.opg.com/release/ontario-opens-new-nuclear-discovery-centre-in-port-hope
+          - generic [ref=e461] [cursor=pointer]:
+            - img [ref=e463] [cursor=pointer]
+            - heading [level=3] [ref=e465] [cursor=pointer]:
+              - text: Ontario opens New Nuclear Discovery Centre in Port
+              - generic [ref=e466] [cursor=pointer]: Hope 
+        - link [ref=e470] [cursor=pointer]:
+          - /url: https://www.opg.com/release/opg-osc-and-otu-launch-the-wattnext-energy-literacy-program
+          - generic [ref=e471] [cursor=pointer]:
+            - img [ref=e473] [cursor=pointer]
+            - heading [level=3] [ref=e475] [cursor=pointer]:
+              - text: OPG, OSC, and OTU launch the WattNext energy literacy
+              - generic [ref=e476] [cursor=pointer]: program 
+        - tabpanel [ref=e477]:
+          - link [ref=e480] [cursor=pointer]:
+            - /url: https://www.opg.com/release/opg-reports-2026-first-quarter-financial-results
+            - generic [ref=e481] [cursor=pointer]:
+              - img [ref=e483] [cursor=pointer]
+              - heading [level=3] [ref=e485] [cursor=pointer]:
+                - text: OPG reports 2026 first quarter financial
+                - generic [ref=e486] [cursor=pointer]: results 
+        - tabpanel [ref=e487]:
+          - link "Read more regarding OPG reports 2025 fourth quarter financial results" [ref=e490] [cursor=pointer]:
+            - /url: https://www.opg.com/release/opg-reports-2025-fourth-quarter-financial-results
+            - generic [ref=e491] [cursor=pointer]:
+              - img "A male worker in a hard hat and safety glasses prepares to weld a nuclear unit bellows assembly." [ref=e493] [cursor=pointer]
+              - generic [ref=e494] [cursor=pointer]:
+                - heading "OPG reports 2025 fourth quarter financial results " [level=3] [ref=e495] [cursor=pointer]:
+                  - text: OPG reports 2025 fourth quarter financial
+                  - generic [ref=e496] [cursor=pointer]: results 
+                - paragraph: Today, Ontario Power Generation reported its financial and operating results for the fourth quarter of 2025.
+        - tabpanel [ref=e497]:
+          - link "Read more regarding Watt’s New | February 2026" [ref=e500] [cursor=pointer]:
+            - /url: https://interactive.opg.com/watts-new/2026-02/
+            - generic [ref=e501] [cursor=pointer]:
+              - img "An aerial view of Darlington Nuclear Generating Station." [ref=e503] [cursor=pointer]
+              - generic [ref=e504] [cursor=pointer]:
+                - heading "Watt’s New | February 2026 " [level=3] [ref=e505] [cursor=pointer]:
+                  - text: Watt’s New | February
+                  - generic [ref=e506] [cursor=pointer]: 2026 
+                - paragraph: In this issue of OPG's Watt's New, learn about how we completed construction on an important clean energy project, under budget and ahead of schedule.
+        - tabpanel [ref=e507]:
+          - link "Read more regarding OPG and NYPA to collaborate on new nuclear innovation" [ref=e510] [cursor=pointer]:
+            - /url: https://www.opg.com/news/opg-and-nypa-to-collaborate-on-new-nuclear-innovation
+            - generic [ref=e511] [cursor=pointer]:
+              - img "A digital rendering depicting OPG's new Small Modular Reactor at Darlington." [ref=e513] [cursor=pointer]
+              - generic [ref=e514] [cursor=pointer]:
+                - heading "OPG and NYPA to collaborate on new nuclear innovation " [level=3] [ref=e515] [cursor=pointer]:
+                  - text: OPG and NYPA to collaborate on new nuclear
+                  - generic [ref=e516] [cursor=pointer]: innovation 
+                - paragraph: OPG and the New York Power Authority have signed an agreement to collaborate on nuclear innovation.
+        - tabpanel [ref=e517]:
+          - link [ref=e520] [cursor=pointer]:
+            - /url: https://interactive.opg.com/2025-november/watts-new/
+            - heading [level=3] [ref=e524] [cursor=pointer]:
+              - text: Watt’s New | November
+              - generic [ref=e525] [cursor=pointer]: 2025 
+        - tabpanel [ref=e526]:
+          - link [ref=e529] [cursor=pointer]:
+            - /url: https://www.opg.com/release/opg-reports-2025-third-quarter-financial-results
+            - generic [ref=e530] [cursor=pointer]:
+              - img [ref=e532] [cursor=pointer]
+              - heading [level=3] [ref=e534] [cursor=pointer]:
+                - text: OPG reports 2025 third quarter financial
+                - generic [ref=e535] [cursor=pointer]: results 
+        - tabpanel [ref=e536]:
+          - link [ref=e539] [cursor=pointer]:
+            - /url: https://www.opg.com/release/cgf-and-bof-announce-innovative-equity-investment-in-world-leading-opg-smr-project
+            - generic [ref=e540] [cursor=pointer]:
+              - img [ref=e542] [cursor=pointer]
+              - heading [level=3] [ref=e544] [cursor=pointer]:
+                - text: Canada Growth Fund and Building Ontario Fund announce innovative equity investment in world-leading OPG SMR
+                - generic [ref=e545] [cursor=pointer]: project 
+        - tabpanel [ref=e546]:
+          - link [ref=e549] [cursor=pointer]:
+            - /url: https://www.opg.com/release/ontario-opens-new-nuclear-discovery-centre-in-port-hope
+            - generic [ref=e550] [cursor=pointer]:
+              - img [ref=e552] [cursor=pointer]
+              - heading [level=3] [ref=e554] [cursor=pointer]:
+                - text: Ontario opens New Nuclear Discovery Centre in Port
+                - generic [ref=e555] [cursor=pointer]: Hope 
+        - tabpanel [ref=e556]:
+          - link [ref=e559] [cursor=pointer]:
+            - /url: https://www.opg.com/release/opg-osc-and-otu-launch-the-wattnext-energy-literacy-program
+            - generic [ref=e560] [cursor=pointer]:
+              - img [ref=e562] [cursor=pointer]
+              - heading [level=3] [ref=e564] [cursor=pointer]:
+                - text: OPG, OSC, and OTU launch the WattNext energy literacy
+                - generic [ref=e565] [cursor=pointer]: program 
+        - link [ref=e569] [cursor=pointer]:
+          - /url: https://www.opg.com/release/opg-reports-2026-first-quarter-financial-results
+          - generic [ref=e570] [cursor=pointer]:
+            - img [ref=e572] [cursor=pointer]
+            - heading [level=3] [ref=e574] [cursor=pointer]:
+              - text: OPG reports 2026 first quarter financial
+              - generic [ref=e575] [cursor=pointer]: results 
+        - link [ref=e579] [cursor=pointer]:
+          - /url: https://www.opg.com/release/opg-reports-2025-fourth-quarter-financial-results
+          - generic [ref=e580] [cursor=pointer]:
+            - img [ref=e582] [cursor=pointer]
+            - heading [level=3] [ref=e584] [cursor=pointer]:
+              - text: OPG reports 2025 fourth quarter financial
+              - generic [ref=e585] [cursor=pointer]: results 
+        - link [ref=e589] [cursor=pointer]:
+          - /url: https://interactive.opg.com/watts-new/2026-02/
+          - generic [ref=e590] [cursor=pointer]:
+            - img [ref=e592] [cursor=pointer]
+            - heading [level=3] [ref=e594] [cursor=pointer]:
+              - text: Watt’s New | February
+              - generic [ref=e595] [cursor=pointer]: 2026 
+        - link [ref=e599] [cursor=pointer]:
+          - /url: https://www.opg.com/news/opg-and-nypa-to-collaborate-on-new-nuclear-innovation
+          - generic [ref=e600] [cursor=pointer]:
+            - img [ref=e602] [cursor=pointer]
+            - heading [level=3] [ref=e604] [cursor=pointer]:
+              - text: OPG and NYPA to collaborate on new nuclear
+              - generic [ref=e605] [cursor=pointer]: innovation 
+        - link [ref=e609] [cursor=pointer]:
+          - /url: https://interactive.opg.com/2025-november/watts-new/
+          - heading [level=3] [ref=e613] [cursor=pointer]:
+            - text: Watt’s New | November
+            - generic [ref=e614] [cursor=pointer]: 2025 
+        - link [ref=e618] [cursor=pointer]:
+          - /url: https://www.opg.com/release/opg-reports-2025-third-quarter-financial-results
+          - generic [ref=e619] [cursor=pointer]:
+            - img [ref=e621] [cursor=pointer]
+            - heading [level=3] [ref=e623] [cursor=pointer]:
+              - text: OPG reports 2025 third quarter financial
+              - generic [ref=e624] [cursor=pointer]: results 
+        - link [ref=e628] [cursor=pointer]:
+          - /url: https://www.opg.com/release/cgf-and-bof-announce-innovative-equity-investment-in-world-leading-opg-smr-project
+          - generic [ref=e629] [cursor=pointer]:
+            - img [ref=e631] [cursor=pointer]
+            - heading [level=3] [ref=e633] [cursor=pointer]:
+              - text: Canada Growth Fund and Building Ontario Fund announce innovative equity investment in world-leading OPG SMR
+              - generic [ref=e634] [cursor=pointer]: project 
+        - link [ref=e638] [cursor=pointer]:
+          - /url: https://www.opg.com/release/ontario-opens-new-nuclear-discovery-centre-in-port-hope
+          - generic [ref=e639] [cursor=pointer]:
+            - img [ref=e641] [cursor=pointer]
+            - heading [level=3] [ref=e643] [cursor=pointer]:
+              - text: Ontario opens New Nuclear Discovery Centre in Port
+              - generic [ref=e644] [cursor=pointer]: Hope 
+        - link [ref=e648] [cursor=pointer]:
+          - /url: https://www.opg.com/release/opg-osc-and-otu-launch-the-wattnext-energy-literacy-program
+          - generic [ref=e649] [cursor=pointer]:
+            - img [ref=e651] [cursor=pointer]
+            - heading [level=3] [ref=e653] [cursor=pointer]:
+              - text: OPG, OSC, and OTU launch the WattNext energy literacy
+              - generic [ref=e654] [cursor=pointer]: program 
+      - button "Next" [ref=e655] [cursor=pointer]: 
+      - tablist [ref=e656]:
+        - tab "1 of 3" [ref=e657] [cursor=pointer]: "1"
+        - tab "2 of 3" [selected] [ref=e658] [cursor=pointer]: "2"
+        - tab "3 of 3" [ref=e659] [cursor=pointer]: "3"
+        - tab "4 of 3" [ref=e660] [cursor=pointer]: "4"
+        - tab "5 of 3" [ref=e661] [cursor=pointer]: "5"
+        - tab "6 of 3" [ref=e662] [cursor=pointer]: "6"
+        - tab "7 of 3" [ref=e663] [cursor=pointer]: "7"
+        - tab "8 of 3" [ref=e664] [cursor=pointer]: "8"
+        - tab "9 of 3" [ref=e665] [cursor=pointer]: "9"
+  - generic [ref=e671]:
+    - generic [ref=e674]:
+      - generic [ref=e676]:
+        - generic [ref=e677]:
+          - heading "Subscribe and stay informed" [level=3] [ref=e678]
+          - paragraph [ref=e679]: Sign up to receive the latest news, project updates, and event information from OPG.
+        - generic [ref=e680]:
+          - textbox "Your email address" [ref=e681]
+          - button "Subscribe" [ref=e682] [cursor=pointer]
+      - generic:
+        - generic: 
+        - text:  
+    - navigation "breadcrumbs" [ref=e688]:
+      - listitem [ref=e689]:
+        - link "Home" [ref=e690] [cursor=pointer]:
+          - /url: https://www.opg.com
+      - listitem [ref=e691]:
+        - text: 
+        - generic "current page" [ref=e692]: Home
+  - contentinfo [ref=e702]:
+    - generic [ref=e703]:
+      - generic [ref=e704]:
+        - list [ref=e706]:
+          - listitem [ref=e707]:
+            - link "Careers" [ref=e708] [cursor=pointer]:
+              - /url: https://www.opg.com/careers/
+          - listitem [ref=e709]:
+            - link "Investors" [ref=e710] [cursor=pointer]:
+              - /url: https://www.opg.com/investor-relations/
+          - listitem [ref=e711]:
+            - link "Reports" [ref=e712] [cursor=pointer]:
+              - /url: https://www.opg.com/reporting/
+          - listitem [ref=e713]:
+            - link "Contact us" [ref=e714] [cursor=pointer]:
+              - /url: https://www.opg.com/contact-us/
+          - listitem [ref=e715]:
+            - link "Newsroom" [ref=e716] [cursor=pointer]:
+              - /url: https://www.opg.com/news-resources/newsroom/
+          - listitem [ref=e717]:
+            - link "Suppliers" [ref=e718] [cursor=pointer]:
+              - /url: https://www.opg.com/suppliers/
+          - listitem [ref=e719]:
+            - link "Employees & pensioners" [ref=e720] [cursor=pointer]:
+              - /url: https://www.opg.com/employees-and-pensioners/
+        - link "OPG" [ref=e723] [cursor=pointer]:
+          - /url: https://www.opg.com
+          - img "OPG" [ref=e724] [cursor=pointer]
+      - generic [ref=e725]:
+        - list [ref=e727]:
+          - listitem [ref=e728]:
+            - link "Facebook" [ref=e729] [cursor=pointer]:
+              - /url: https://www.facebook.com/OntarioPowerGeneration
+              - generic [ref=e730] [cursor=pointer]: 
+          - listitem [ref=e731]:
+            - link "X" [ref=e732] [cursor=pointer]:
+              - /url: https://x.com/opg
+          - listitem [ref=e733]:
+            - link "Instagram" [ref=e734] [cursor=pointer]:
+              - /url: https://www.instagram.com/opgpics
+              - generic [ref=e735] [cursor=pointer]: 
+          - listitem [ref=e736]:
+            - link "YouTube" [ref=e737] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/opgvideos
+              - generic [ref=e738] [cursor=pointer]: 
+          - listitem [ref=e739]:
+            - link "LinkedIn" [ref=e740] [cursor=pointer]:
+              - /url: https://ca.linkedin.com/company/ontario-power-generation
+              - generic [ref=e741] [cursor=pointer]: 
+          - listitem [ref=e742]:
+            - link "Threads" [ref=e743] [cursor=pointer]:
+              - /url: https://www.threads.net/@opgpics
+        - generic [ref=e744]: © 2026 Ontario Power Generation Inc. All Rights Reserved.
+        - list [ref=e746]:
+          - listitem [ref=e747]:
+            - link "Terms" [ref=e748] [cursor=pointer]:
+              - /url: https://www.opg.com/terms-conditions/
+          - listitem [ref=e749]:
+            - link "Accessibility" [ref=e750] [cursor=pointer]:
+              - /url: https://www.opg.com/about-us/governance-regulation/accessibility/
+          - listitem [ref=e751]:
+            - link "Privacy Policy" [ref=e752] [cursor=pointer]:
+              - /url: https://www.opg.com/privacy/
+```

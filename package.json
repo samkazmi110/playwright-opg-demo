@@ -1,0 +1,19 @@
+{
+  "name": "playwright-opg-demo",
+  "version": "1.0.0",
+  "description": "Playwright demo suite for OPG website navigation and homepage smoke coverage.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.3",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.3"
+  }
+}
